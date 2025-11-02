@@ -1,1 +1,2 @@
-this is my first second git file 
+this is my first second git file
+added a new note 
